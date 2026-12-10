@@ -1,0 +1,46 @@
+Les étapes du projet Predicting airline satisfactions
+
+1. Découverte des données (EDA)
+   - head(), info(), describe()
+   - Dimensions des fichiers
+   - Types des variables
+   - Valeurs manquantes
+   - Doublons
+
+
+2. Analyse exploratoire
+   - Répartition des passagers satisfaits
+   - Satisfaction selon l'âge
+   - Satisfaction selon la classe
+   - Satisfaction selon le type de voyage
+   - Influence du Wi-Fi, du confort et des retards
+
+   
+3. Nettoyage des données
+   - Traiter les valeurs manquantes
+   - Vérifier les valeurs aberrantes
+   - Supprimer les colonnes inutiles
+   - Identifier les variables catégorielles
+
+4. Feature Engineering
+   - Créer de nouvelles variables
+   - Transformer les variables catégorielles
+   - Standardiser certaines variables numériques si nécessaire
+
+5. Entraînement des modèles
+   - Logistic Regression
+   - Decision Tree
+   - Random Forest
+   - XGBoost ou LightGBM
+
+6. Évaluation et optimisation
+   - Accuracy
+   - Precision
+   - Recall
+   - F1-score
+   - Cross-validation
+   
+7. Prédiction et soumission
+   - Prédire la satisfaction du fichier test
+   - Créer le fichier CSV final
+   - Vérifier son format
